@@ -38,6 +38,7 @@ You decide who can see your location.
 
 - share your location with selected contacts or groups
 - join movements to share your location temporarily
+- pin your location on the map by hand when GPS is jammed or inaccurate
 - control visibility at any time
 
 # Keywords
