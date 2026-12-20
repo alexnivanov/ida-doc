@@ -8,9 +8,7 @@ Places, events & people
 
 # Promotional Text
 
-iDa shows what’s happening around you right now.
-Places, events and people with shared interests - all on one map.
-Gather a group and step into the real world.
+New: your time on the map is a currency. Earn bonuses and dress up your avatar in the shop. For the New Year - a Santa hat and reindeer antlers.
 
 # Description
 
@@ -24,6 +22,14 @@ Explore the city and see what’s happening around you.
 - find interesting places and events nearby 
 - see who’s there right now and chat with others
 - create your own places and events - public or private
+
+⏱ Time is your currency
+
+Time adds up while you're on the map.
+
+- bonuses for opening the app every day, the first steps, check-ins and invited friends
+- spend your time in the shop: accessories for your avatar and shapes of your marker
+- everyone sees your accessory - on the map, in your profile and in chats
 
 👥 Communities & interests
 
@@ -40,6 +46,10 @@ You decide who can see your location.
 - join movements to share your location temporarily
 - pin your location on the map by hand when GPS is jammed or inaccurate
 - control visibility at any time
+
+# What's New
+
+Your time on the map is now a currency: bonuses for the first steps, check-ins and friends. The shop has accessories for your avatar and new shapes of the marker. And it's snowing on the map ❄️
 
 # Keywords
 
