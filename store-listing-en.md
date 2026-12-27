@@ -49,7 +49,7 @@ You decide who can see your location.
 
 # What's New
 
-Your time on the map is now a currency: bonuses for the first steps, check-ins and friends. The shop has accessories for your avatar and new shapes of the marker. And it's snowing on the map ❄️
+New in the shop: a viking helmet and a captain's cap ⚓️ The map tells you why your time has stopped, and a new "Home" place is private from the start.
 
 # Keywords
 
