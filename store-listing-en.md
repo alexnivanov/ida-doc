@@ -49,7 +49,7 @@ You decide who can see your location.
 
 # What's New
 
-New in the shop: a viking helmet and a captain's cap ⚓️ The map tells you why your time has stopped, and a new "Home" place is private from the start.
+Choose your map: Google or Yandex, the switch is in the layers. Both come in new colors, day and night. Places around you and opening hours now come from OpenStreetMap, and you can link your public place to it.
 
 # Keywords
 
